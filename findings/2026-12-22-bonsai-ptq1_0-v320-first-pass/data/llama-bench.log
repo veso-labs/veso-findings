@@ -1,0 +1,8 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Pro WX 9100 (RADV VEGA10) (radv) | uma: 0 | fp16: 1 | bf16: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none | arch: AMD_GCN
+| model                          |       size |     params | backend    | ngl |  fa | dev          |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | ------------ | --------------: | -------------------: |
+| qwen35 27B unknown, may not work |   5.57 GiB |    26.90 B | Vulkan     |  99 |   1 | Vulkan0      |            pp64 |         63.87 ± 0.00 |
+| qwen35 27B unknown, may not work |   5.57 GiB |    26.90 B | Vulkan     |  99 |   1 | Vulkan0      |            tg32 |          6.23 ± 0.00 |
+
+build: e748244 (338)

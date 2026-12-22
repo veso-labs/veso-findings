@@ -1,0 +1,31 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Pro WX 9100 (RADV VEGA10) (radv) | uma: 0 | fp16: 1 | bf16: 0 | warp size: 64 | shared memory: 65536 | int dot: 0 | matrix cores: none | arch: AMD_GCN
+PASS CPU GET_ROWS (K=256,R=8)                   max_abs=0 rel_rms=0
+PASS CPU MUL_MAT(f32,64x1x128)                  max_abs=0.0123699 rel_rms=0.004477
+PASS CPU MUL_MAT(f32,128x1x2048)                max_abs=0.0485083 rel_rms=0.00383848
+PASS CPU MUL_MAT(f32,64x2x128)                  max_abs=0.0170588 rel_rms=0.00287924
+PASS CPU MUL_MAT(f32,128x2x2048)                max_abs=0.0531983 rel_rms=0.00390736
+PASS CPU MUL_MAT(f32,64x4x128)                  max_abs=0.0187284 rel_rms=0.00393701
+PASS CPU MUL_MAT(f32,128x4x2048)                max_abs=0.0517406 rel_rms=0.00362789
+PASS CPU MUL_MAT(f32,64x8x128)                  max_abs=0.0181417 rel_rms=0.00374117
+PASS CPU MUL_MAT(f32,128x8x2048)                max_abs=0.0652215 rel_rms=0.00380147
+PASS CPU MUL_MAT(f32,64x16x512)                 max_abs=0.0322628 rel_rms=0.00376565
+PASS CPU MUL_MAT(f32,128x64x5120)               max_abs=0.102736 rel_rms=0.00378136
+PASS CPU MUL_MAT_ID(M=64,N=1,K=512)             max_abs=0.0294464 rel_rms=0.0038794
+PASS CPU MUL_MAT_ID(M=64,N=16,K=512)            max_abs=0.0337309 rel_rms=0.00374103
+PASS Vulkan0 GET_ROWS (K=256,R=8)               max_abs=0 rel_rms=0
+PASS Vulkan0 MUL_MAT(f32,64x1x128)              max_abs=4.76837e-07 rel_rms=9.19777e-08
+PASS Vulkan0 MUL_MAT(f32,128x1x2048)            max_abs=1.19209e-06 rel_rms=8.75739e-08
+PASS Vulkan0 MUL_MAT(f32,64x2x128)              max_abs=2.38419e-07 rel_rms=5.72736e-08
+PASS Vulkan0 MUL_MAT(f32,128x2x2048)            max_abs=1.2219e-06 rel_rms=9.59705e-08
+PASS Vulkan0 MUL_MAT(f32,64x4x128)              max_abs=2.38419e-07 rel_rms=6.84674e-08
+PASS Vulkan0 MUL_MAT(f32,128x4x2048)            max_abs=1.90735e-06 rel_rms=8.74684e-08
+PASS Vulkan0 MUL_MAT(f32,64x8x128)              max_abs=0.0103843 rel_rms=0.00143494
+PASS Vulkan0 MUL_MAT(f32,128x8x2048)            max_abs=0.14063 rel_rms=0.00512537
+PASS Vulkan0 MUL_MAT(f16,64x1x512)              max_abs=4.76837e-07 rel_rms=4.82868e-08
+PASS Vulkan0 MUL_MAT(f16,128x16x512)            max_abs=0.0459538 rel_rms=0.00283662
+PASS Vulkan0 MUL_MAT(f32,64x16x512)             max_abs=0.0346975 rel_rms=0.00266298
+PASS Vulkan0 MUL_MAT(f32,128x64x5120)           max_abs=0.127402 rel_rms=0.00327483
+PASS Vulkan0 MUL_MAT_ID(M=64,N=1,K=512)         max_abs=4.76837e-07 rel_rms=7.63513e-08
+PASS Vulkan0 MUL_MAT_ID(M=64,N=16,K=512)        max_abs=0.044939 rel_rms=0.00278491
+Summary: 28 passed, 0 failed (vk_backends=1)
